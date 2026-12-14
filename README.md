@@ -51,6 +51,8 @@
 
 <div align="center">
 
+<img src="https://raw.githubusercontent.com/Cyanide07x/Cyanide07x/output/contrib-graph.svg" alt="Cyanide07x Contribution Graph" width="100%" />
+
 <img src="https://raw.githubusercontent.com/Cyanide07x/Cyanide07x/output/github-snake.svg" alt="Cyanide07x GitHub Contribution Snake" width="100%" />
 
 <sub>`▲ EVERY CRIMSON TILE = ONE COMMIT = ONE STEP FORWARD ▲`</sub>
