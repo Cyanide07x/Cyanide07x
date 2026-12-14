@@ -1,4 +1,4 @@
-name: Generate Snake
+name: Generate Snake + Contribution Graph
 
 on:
   schedule:
@@ -16,6 +16,15 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 10
     steps:
+      - name: Checkout repo (to get the script)
+        uses: actions/checkout@v5
+
+      - name: Generate contribution graph with month + year labels
+        env:
+          GH_USER: ${{ github.repository_owner }}
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python3 scripts/contrib_graph.py dist/contrib-graph.svg
+
       - name: Generate snake SVG
         uses: Platane/snk/svg-only@v3
         with:
